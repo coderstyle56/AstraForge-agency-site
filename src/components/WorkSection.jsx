@@ -617,7 +617,7 @@ const PROJECTS = [
     name: 'RESTAURANT\nFOOD',
     tag: 'Web / UI',
     year: '2026',
-    url: 'https://restuarant-site-jet.vercel.app/',
+    url: 'https://aurelia-green-kappa.vercel.app/',
     desc: 'Full-stack restaurant site with booking system.',
     bg: 'transparent',
     color: '#f5c842',
