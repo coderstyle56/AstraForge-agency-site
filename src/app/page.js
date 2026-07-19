@@ -29,7 +29,7 @@ export default function Home() {
         {/* Black hole + Services merged section */}
         <Services />
         <WorkSection />
-        <Stats />
+        {/* <Stats /> */}
         <Process />
         {/* <Team /> */}
         <CTA />
