@@ -135,10 +135,10 @@
 export default function Footer() {
   // ✏️ Replace these with your actual profile URLs
   const socials = [
-    { name: 'Instagram', url: 'https://instagram.com/yourhandle' },
+    // { name: 'Instagram', url: 'https://instagram.com/yourhandle' },
     { name: 'Twitter',   url: 'https://twitter.com/astraforge_2025' },
-    { name: 'Dribbble',  url: 'https://dribbble.com/yourhandle' },
-    { name: 'LinkedIn',  url: 'https://linkedin.com/in/yourhandle' },
+    // { name: 'Dribbble',  url: 'https://dribbble.com/yourhandle' },
+    // { name: 'LinkedIn',  url: 'https://linkedin.com/in/yourhandle' },
   ]
 
   return (
