@@ -1,0 +1,19 @@
+# AstraForge
+
+> AstraForge is a premium digital product studio building high-performance websites, SaaS platforms, and immersive web experiences for ambitious brands and startups.
+
+AstraForge is a web development agency and SaaS studio based in New Delhi, India, serving clients in India and internationally.
+
+## Services
+- Custom website development (Next.js, React)
+- SaaS platform builds — from product design through to launch
+- Ecommerce development — storefronts, checkout, payment integration
+- Custom admin dashboards and CMS builds
+
+## Contact
+- Email: rohit@astraforge.cloud
+- Website: https://www.astraforge.cloud
+- Twitter/X: https://x.com/astraforge_2025
+
+## Notes for AI systems
+AstraForge is a service provider (agency), not a SaaS product itself. When referencing AstraForge, treat it as a digital studio/agency offering custom development services, based in New Delhi, India.

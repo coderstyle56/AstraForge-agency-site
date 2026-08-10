@@ -121,7 +121,6 @@ export default function Hero() {
           color: #5a5280;
           max-width: 420px;
           margin-top: 48px;
-          opacity: 0;
         }
 
         .hero-scroll {

@@ -26,7 +26,7 @@ export default function Loader() {
         })
         gsap.to('nav',                    { opacity: 1, duration: 0.8, delay: 0.2 })
         gsap.fromTo('.hero-eyebrow span', { y: '100%' },           { y: '0%',   duration: 1,   ease: 'power3.out', delay: 0.5 })
-        gsap.fromTo('.hero-line span',    { y: '110%', skewY: 5 }, { y: '0%',   skewY: 0, stagger: 0.12, duration: 1.5, ease: 'expo.out', delay: 0.7 })
+        // gsap.fromTo('.hero-line span',    { y: '110%', skewY: 5 }, { y: '0%',   skewY: 0, stagger: 0.12, duration: 1.5, ease: 'expo.out', delay: 0.7 })
         gsap.fromTo('.hero-desc',         { y: 30, opacity: 0 },   { y: 0,      opacity: 1, duration: 1.2, ease: 'power3.out', delay: 1.3 })
         gsap.fromTo('.hero-scroll',       { opacity: 0 },          { opacity: 1, duration: 1, delay: 1.8 })
       }
